@@ -12,7 +12,7 @@
     # <release version> is something like "8.0-preview5"
     # <release channel> is something like ".NET 8 Preview 5"
     darc add-subscription --source-repo 'https://github.com/dotnet/aspnetcore' --target-repo 'https://github.com/dotnet/extensions' --target-branch 'release/<release version>' --channel '<release channel>' --update-frequency EveryDay --trigger
-    darc add-subscription --source-repo 'https://github.com/dotnet/arcade' --target-repo 'https://github.com/azure/dotnet/extensions' --target-branch 'release/<release version>' --channel '.NET Eng - Latest' --update-frequency EveryWeek --trigger
+    darc add-subscription --source-repo 'https://github.com/dotnet/arcade' --target-repo 'https://github.com/dotnet/extensions' --target-branch 'release/<release version>' --channel '.NET Eng - Latest' --update-frequency EveryWeek --trigger
     ```
 * Update merge policies for the new subscriptions with the following:
     ```
